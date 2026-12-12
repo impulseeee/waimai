@@ -2,7 +2,7 @@
 
 对比美团外卖、京东外卖和淘宝闪购的同款商品到手价，查看最低价、价差和预计送达时间。可以直接录价，也可以一次选取三张结算截图，在本机识别金额。
 
-[打开网页版](https://impulseeee.github.io/waimai/) · [下载 Android APK](https://github.com/impulseeee/waimai/releases/download/v1.0.0/fanbibi-1.0.0.apk) · [查看发布说明](https://github.com/impulseeee/waimai/releases/latest) · [报价接口文档](FEED.md)
+[打开网页版](https://impulseeee.github.io/waimai/) · [下载 Android APK](https://impulseeee.github.io/waimai/downloads/v1.0.0/fanbibi-1.0.0.apk) · [查看发布说明](https://github.com/impulseeee/waimai/releases/latest) · [报价接口文档](FEED.md)
 
 > 首页提供 16 件示例商品，尚未接入三家平台的实时个人结算价。实际选购时，请在「手动比价」中使用自己账号的结算页。
 
@@ -53,7 +53,7 @@ npm start
 | 静态网站 | `npm run build:static` | dist 目录，部署到 HTTPS 静态主机，支持子目录 |
 | Android 本地网页 | `npm run build:android` | dist-android 目录，用于生成 APK |
 
-APK 构建及签名步骤见 [Android 构建说明](android/README.md)。GitHub Pages 从 gh-pages 分支根目录提供静态网站。更新网页后需重新生成并部署静态文件。
+安装包和校验文件存放在 gh-pages 分支的 downloads 目录。更新网页时请保留该目录。APK 构建及签名步骤见 [Android 构建说明](android/README.md)。GitHub Pages 从 gh-pages 分支根目录提供静态网站。更新网页后需重新生成并部署静态文件。
 
 网页使用 React、TypeScript 和 Vite。比价算法在 src/model.ts，示例商品在 src/catalog.ts，截图识别在 src/ocr。测试使用本地模拟报价，不访问真实平台。
 
