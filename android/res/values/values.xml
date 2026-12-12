@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">饭比比</string>
+    <string name="no_picker">请安装支持选择图片的文件管理器，或手动输入价格。</string>
+    <string name="no_browser">未找到可打开该平台的浏览器。</string>
+    <string name="not_image">请选择可读取的图片。</string>
+    <string name="max_images">一次请选择 1 至 3 张结算截图。</string>
+    <string name="load_error">未能加载本地页面，请更新 Android 系统 WebView 后重新打开饭比比。</string>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorAccent">#FF630D</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

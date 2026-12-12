@@ -1,0 +1,8 @@
+out/
+*.apk
+*.aab
+*.idsig
+*.p12
+*.jks
+*.keystore
+password.txt
